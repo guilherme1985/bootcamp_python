@@ -1,3 +1,6 @@
+# Ignore as pastas das aulas
+aula_02/
+
 # Python
 __pycache__/
 *.pyc
